@@ -12,6 +12,9 @@ export default function Home() {
       <h1 className="text-center text-4xl font-semibold tracking-tight text-black dark:text-zinc-50">
         {greeting}
       </h1>
+      <p className="text-center text-xl text-zinc-600 dark:text-zinc-400">
+        Built during the Building with AI agents course.
+      </p>
       <TodayDate />
       <p className="text-center text-sm text-zinc-600 dark:text-zinc-400">
         Set{" "}
