@@ -1,3 +1,5 @@
+import TodayDate from "./today-date";
+
 const FALLBACK_GREETING = "Hello from Vercel";
 
 export default function Home() {
@@ -10,6 +12,7 @@ export default function Home() {
       <h1 className="text-center text-4xl font-semibold tracking-tight text-black dark:text-zinc-50">
         {greeting}
       </h1>
+      <TodayDate />
       <p className="text-center text-sm text-zinc-600 dark:text-zinc-400">
         Set{" "}
         <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
